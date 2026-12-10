@@ -1,0 +1,14 @@
+# Documentation-only release; ignore everything unless explicitly allowed.
+*
+!README.md
+!README.ko.md
+!.gitignore
+!docs/
+!docs/architecture.en.md
+!docs/architecture.ko.md
+!docs/findings.en.md
+!docs/findings.ko.md
+!docs/reproducibility.en.md
+!docs/reproducibility.ko.md
+!docs/policy.en.md
+!docs/policy.ko.md
