@@ -18,7 +18,10 @@ This is an independent documentation-first research archive, not an official Sup
 | V71 — Timbre-quality evaluation | [Read](docs/v71.en.md) | [읽기](docs/v71.ko.md) |
 | V14 — Controllable acoustic attributes | [Read](docs/v14.en.md) | [읽기](docs/v14.ko.md) |
 | V4-C — Timbre and prosody | [Read](docs/v4c.en.md) | [읽기](docs/v4c.ko.md) |
+## Runnable examples
+[English guide](docs/examples.en.md) · [한국어 안내](docs/examples.ko.md)
 
+Three newly written numerical demonstrations and regression tests use only Python's standard library. No voice assets, trained models or third-party code.
 These are historical methodological summaries, not downloadable voice presets or trained models.
 Historical controlled-preset experiments are not evidence of accurate reproduction of unseen human speakers. No new synthesis or training was performed for this documentation release. The archive deliberately contains no voice assets or executable model.
 
