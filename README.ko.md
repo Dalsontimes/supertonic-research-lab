@@ -11,6 +11,14 @@
 | Apple Silicon과 재현성 | [읽기](docs/reproducibility.ko.md) | [Read](docs/reproducibility.en.md) |
 | 연구 윤리·자료·출처 | [읽기](docs/policy.ko.md) | [Read](docs/policy.en.md) |
 
+## 핵심 연구 기준선
+| 기준선 | 한국어 | English |
+|---|---|---|
+| V71 — 음색 품질 평가 | [읽기](docs/v71.ko.md) | [Read](docs/v71.en.md) |
+| V14 — 음성 특성 조절축 | [읽기](docs/v14.ko.md) | [Read](docs/v14.en.md) |
+| V4-C — 음색과 운율 | [읽기](docs/v4c.ko.md) | [Read](docs/v4c.en.md) |
+
+과거 연구의 방법론적 요약이며 음성 프리셋이나 학습 모델은 제공하지 않습니다.
 음성 파일, 개인별 스타일, 임베딩, 학습 가중치, 외부 소스는 배포하지 않습니다. 과거 제어 실험은 처음 보는 실제 화자의 정확한 복원을 입증하지 않습니다. 이번 문서 공개를 위해 합성이나 학습을 새로 실행하지 않았습니다.
 
 공식 자료: [모델 카드](https://huggingface.co/Supertone/supertonic-3) · [공식 소스 보관소](https://github.com/supertone-oss-archive/supertonic).
