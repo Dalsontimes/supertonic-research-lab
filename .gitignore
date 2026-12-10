@@ -1,4 +1,4 @@
-# Documentation-only release; ignore everything unless explicitly allowed.
+# Voice-free research release: explicit allowlist only.
 *
 !README.md
 !README.ko.md
@@ -24,3 +24,14 @@
 !examples/research_baselines.py
 !tests/
 !tests/test_research_baselines.py
+!tests/test_analysis.py
+!tests/test_battery.py
+!backend/
+!backend/__init__.py
+!backend/analysis/
+!backend/analysis/__init__.py
+!backend/analysis/audio_metrics.py
+!backend/analysis/matrix_metrics.py
+!backend/analysis/punctuation_pauses.py
+!backend/analysis/battery_metrics.py
+!backend/analysis/probes.py

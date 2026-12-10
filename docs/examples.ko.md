@@ -10,7 +10,7 @@ python3 examples/research_baselines.py all
 python3 examples/research_baselines.py v71
 python3 examples/research_baselines.py v14
 python3 examples/research_baselines.py v4c
-python3 -m unittest discover -s tests -v
+python3 -m unittest discover -s tests -p test_research_baselines.py -v
 ```
 
 | 예제 | 관찰할 점 |
