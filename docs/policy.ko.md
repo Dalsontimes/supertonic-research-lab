@@ -12,7 +12,7 @@
 - [supertonic.embed](https://github.com/kdrkdrkdr/supertonic.embed): 외부 연구 구현. 로컬 수정 실험의 맥락을 밝히기 위한 참고 링크이다.
 - [supertonic-pytorch](https://github.com/chantysothy/supertonic-pytorch): 외부 PyTorch 구현 참고 링크.
 
-외부 코드, 데이터, 모델은 이 판에 포함하지 않는다. 외부 연구자의 성과를 독자 성과로 주장하지 않는다. 자체 문서의 별도 재이용 허락은 소유자 결정 전 부여하지 않는다.
+외부 음성 자료와 모델 가중치는 포함하지 않는다. V71 변환 방식과 V4-C 운율 분석에는 출처를 명시한 MIT 기반 코드가 포함되며 [V71 고지](../v71-training/THIRD_PARTY_NOTICES.md)와 [V4-C 고지](../v4c-voice-builder/THIRD_PARTY_NOTICES.md)를 따른다. 외부 연구자의 성과를 독자 성과로 주장하지 않는다. 자체 문서의 별도 재이용 허락은 소유자 결정 전 부여하지 않는다.
 
 ## 정정
 사실과 출처의 오류는 정정할 수 있다. 불확실한 실험은 확정된 사실과 구분한다. 자료 미포함 정책이 저작권 및 다른 권리에 대한 모든 법적 문제를 해결한다는 보장은 하지 않는다.
