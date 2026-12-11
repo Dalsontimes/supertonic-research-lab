@@ -81,6 +81,13 @@ python builder.py smoke --model /path/to/supertonic-3 --device cpu
 
 2026-12-11 MacBook Air M2: 자동 테스트 7개 통과(교사 혼합, 운율 경사, TTL L2/원소 제한, anchor 손실, 문구 분할, 무음 차단). 공식 M1/M3 프리셋만 사용한 실제 V4-C 단일 업데이트에서 손실 17.553346, 원시 경사 노름 129.401443, TTL 변화 L2 0.002263을 확인했습니다. 3개 교사 시드와 2개 학습 시드의 경로가 실행됐으며 제한을 충족했습니다. 이 손실은 품질 점수가 아니고 학습 전후 청취 성능을 입증하지 않습니다. onnx2torch 인덱싱 deprecation 경고가 있었습니다.
 
+같은 날 실제 WavLM-Large 및 WavLM-base-plus-sv와 공식 ST3를 결합한 V3 단일 업데이트도 CPU에서 통과했습니다. 원시 경사 노름 3.877702, 손실 1.225525, TTL 변화 L2 0.022627이었습니다. 두 모델은 Studio에 보존된 로컬 자산으로 확인했으며 개인 음성은 쓰지 않았습니다. 아래 스크립트는 해당 시험 절차를 CLI로 정리한 것입니다(스크립트 자체의 별도 재실행은 하지 않음).
+
+```sh
+python smoke_v3.py --model /path/to/supertonic-3 \
+  --wavlm /path/to/wavlm-large --speaker-model /path/to/wavlm-base-plus-sv
+```
+
 이 공개판은 과거 Studio의 전체 GUI, 장기 훈련 성능, 최적 프리셋 선택 및 정확한 재개를 재현한 것이 아닙니다. V3 2,000스텝 + V4-C 100스텝의 전체 새 학습과 독립 청취 검증은 수행하지 않았습니다.
 
 ## 공개 범위와 출처
