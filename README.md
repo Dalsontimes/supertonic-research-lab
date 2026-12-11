@@ -49,6 +49,14 @@ The new atlas covers the historical research families, negative results, archite
 | V71 — Timbre-quality evaluation | [Read](docs/v71.en.md) | [읽기](docs/v71.ko.md) |
 | V14 — Controllable acoustic attributes | [Read](docs/v14.en.md) | [읽기](docs/v14.ko.md) |
 | V4-C — Timbre and prosody | [Read](docs/v4c.en.md) | [읽기](docs/v4c.ko.md) |
+## ST100-KO Korean research prompts
+
+[**100 original Korean prompts and evaluation guide**](st100-ko/README.md) · [한국어 설명](st100-ko/README.ko.md)
+
+The historical V71 text set retains its original 80 fitting / 20 held-out sentence split. No voice assets or speaker metadata are included.
+
+[80 fitting prompts](st100-ko/train.tsv) · [20 evaluation prompts](st100-ko/holdout.tsv)
+
 ## V14 Axis Toolkit
 
 [**Try the standalone V14 toolkit**](v14-axis-toolkit/README.md) · [한국어 사용법](v14-axis-toolkit/README.ko.md)
