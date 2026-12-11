@@ -35,3 +35,7 @@
 !backend/analysis/punctuation_pauses.py
 !backend/analysis/battery_metrics.py
 !backend/analysis/probes.py
+!docs/research-atlas.ko.md
+!docs/research-atlas.en.md
+!docs/st02.ko.md
+!docs/st02.en.md
