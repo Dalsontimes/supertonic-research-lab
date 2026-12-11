@@ -81,6 +81,13 @@ python builder.py smoke --model /path/to/supertonic-3 --device cpu
 
 December 11, 2026, MacBook Air M2: seven unit tests passed (hybrid teacher target, prosody gradients, L2/element caps, anchor loss, text split and silence rejection). A real V4-C update using only official M1/M3 presets passed: loss 17.553346, raw gradient norm 129.401443, TTL delta L2 0.002263. All three teacher seeds and two refinement seeds executed and the caps were satisfied. This loss is not a quality score and no listening improvement was demonstrated. onnx2torch emitted indexing deprecation warnings.
 
+The same day, a real CPU V3 update using pretrained WavLM-Large, WavLM-base-plus-sv and official ST3 passed: loss 1.225525, raw gradient norm 3.877702 and TTL delta L2 0.022627. The two models were found in the retained Studio's local assets; no personal recordings were used. The script below packages the executed test as a CLI (the packaged script was not rerun separately).
+
+```sh
+python smoke_v3.py --model /path/to/supertonic-3 \
+  --wavlm /path/to/wavlm-large --speaker-model /path/to/wavlm-base-plus-sv
+```
+
 The original Studio GUI, long-run performance, automatic initialization and exact resume are outside the release. A fresh full V3 2,000-step + V4-C 100-step training and independent listening evaluation were not performed.
 
 ## Publication and attribution
