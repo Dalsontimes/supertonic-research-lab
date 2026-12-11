@@ -48,6 +48,12 @@
 | V71 — 음색 품질 평가 | [읽기](docs/v71.ko.md) | [Read](docs/v71.en.md) |
 | V14 — 음성 특성 조절축 | [읽기](docs/v14.ko.md) | [Read](docs/v14.en.md) |
 | V4-C — 음색과 운율 | [읽기](docs/v4c.ko.md) | [Read](docs/v4c.en.md) |
+## V14 음성 조절축 도구
+
+[**V14 독립 도구 사용법**](v14-axis-toolkit/README.ko.md) · [English guide](v14-axis-toolkit/README.md)
+
+권리를 확보한 스타일 쌍으로 대비 방향을 제작하고, 자체 NPZ 축을 가져와 토큰 재정규화 없이 TTL·DP를 조절합니다. JSON 작업은 Python 표준 라이브러리만 사용하며 M2에서 자동 테스트 11개를 통과했습니다. 기존 학습축 데이터와 음성은 포함하지 않습니다. 자동 의미축 발견이나 새 청취 검증을 주장하지 않습니다.
+
 ## 실행 가능한 연구 예제
 [한국어 안내](docs/examples.ko.md) · [English guide](docs/examples.en.md)
 
