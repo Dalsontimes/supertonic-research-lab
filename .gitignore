@@ -47,3 +47,8 @@
 !v14-axis-toolkit/test_axis_tool.py
 !v14-axis-toolkit/README.md
 !v14-axis-toolkit/README.ko.md
+!st100-ko/
+!st100-ko/train.tsv
+!st100-ko/holdout.tsv
+!st100-ko/README.md
+!st100-ko/README.ko.md
