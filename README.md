@@ -53,9 +53,15 @@ The new atlas covers the historical research families, negative results, archite
 
 [**100 original Korean prompts and evaluation guide**](st100-ko/README.md) · [한국어 설명](st100-ko/README.ko.md)
 
-The historical V71 text set retains its original 80 fitting / 20 held-out sentence split. No voice assets or speaker metadata are included.
+The historical V71 text set retains 80 recovery/development prompts and 20 held-out prompts. Its training protocol further reserves T073–T080 for checkpoint selection (72/8/20). No voice assets or speaker metadata are included.
 
-[80 fitting prompts](st100-ko/train.tsv) · [20 evaluation prompts](st100-ko/holdout.tsv)
+[80 recovery/development prompts](st100-ko/train.tsv) · [20 evaluation prompts](st100-ko/holdout.tsv)
+
+## V71 Shared-TTL Trainer
+
+[**Runnable V71 training implementation**](v71-training/README.md) · [한국어 학습 안내](v71-training/README.ko.md)
+
+Reimplements historical shared-TTL optimization with frozen ST3 and WavLM, pooled layer-4 statistics and multi-resolution spectral loss. Uses the ST100 72 fitting / 8 development / 20 final evaluation split. Supports checkpointing, resume and JSON export. Seven unit tests and a real-model spectral-only TTL update passed on M2 CPU; full pretrained WavLM-Large training is not yet revalidated. No model or voice assets are included.
 
 ## V14 Axis Toolkit
 
