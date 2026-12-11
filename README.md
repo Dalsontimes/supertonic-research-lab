@@ -4,6 +4,14 @@ Independent research on local text-to-speech, speech representation and reproduc
 
 This is an independent documentation-first research archive, not an official Supertone project. Research began in August 2026 on Apple Silicon. We share technical knowledge, including unsuccessful experiments, without distributing recordings, speaker profiles, voice embeddings, trained weights, or third-party source code.
 
+## Research archive update — 2026-12-11
+
+[Complete research atlas (English)](docs/research-atlas.en.md) · [한국어 연구 총람](docs/research-atlas.ko.md)
+
+The new atlas covers the historical research families, negative results, architecture, latent geometry, and next questions. It indexes the findings from 884 immediate experiment entries, 200 numeric validation-prefix families and 1,253 bounded-depth evidence files; these are inventory counts rather than verified experiment counts.
+
+[ST02 — actual public-preset benchmark](docs/st02.en.md) · [한국어 실측 기록](docs/st02.ko.md): 28 finite, non-silent outputs, zero observed clipping, and exact same-condition waveform repetition on the tested runtime. No listening or unseen-speaker success is claimed.
+
 ## Research library
 | Topic | English | 한국어 |
 |---|---|---|
@@ -26,7 +34,7 @@ The numerical demonstrations use only Python's standard library.
 ## Original research analysis modules
 Selected pre-existing Voice Lab analysis files are available under [backend/analysis](backend/analysis/): acoustic metrics, TTL/DP variance decomposition, punctuation-pause measurement and probe aggregation. The original research tests are included. These modules require Python 3.11+, NumPy, librosa, SoundFile and pytest for tests. No audio recordings, model weights or speaker embeddings are bundled.
 These are historical methodological summaries, not downloadable voice presets or trained models.
-Historical controlled-preset experiments are not evidence of accurate reproduction of unseen human speakers. No new synthesis or training was performed for this documentation release. The archive deliberately contains no voice assets or executable model.
+Historical controlled-preset experiments are not evidence of accurate reproduction of unseen human speakers. The original historical documentation release did not rerun those experiments. ST02 was newly executed with official presets only; no new training was performed. The archive deliberately contains no voice assets or executable model.
 
 Upstream: [Supertonic 3 model card](https://huggingface.co/Supertone/supertonic-3) · [Official archived code](https://github.com/supertone-oss-archive/supertonic).
 
