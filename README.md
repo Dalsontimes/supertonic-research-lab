@@ -49,6 +49,12 @@ The new atlas covers the historical research families, negative results, archite
 | V71 — Timbre-quality evaluation | [Read](docs/v71.en.md) | [읽기](docs/v71.ko.md) |
 | V14 — Controllable acoustic attributes | [Read](docs/v14.en.md) | [읽기](docs/v14.ko.md) |
 | V4-C — Timbre and prosody | [Read](docs/v4c.en.md) | [읽기](docs/v4c.ko.md) |
+## V14 Axis Toolkit
+
+[**Try the standalone V14 toolkit**](v14-axis-toolkit/README.md) · [한국어 사용법](v14-axis-toolkit/README.ko.md)
+
+Build local contrast directions from authorized style pairs, import your own NPZ axes, and apply signed raw TTL/DP changes without token renormalization. Python standard library for JSON operations; 11 automated tests passed on M2. Historical learned axis data and voice assets are not included. No automatic semantic-axis discovery or new listening validation is claimed.
+
 ## Runnable examples
 [English guide](docs/examples.en.md) · [한국어 안내](docs/examples.ko.md)
 
