@@ -67,7 +67,7 @@ Reimplements historical shared-TTL optimization with frozen ST3 and WavLM, poole
 
 [**One-reference V3 + V4-C research tool**](v4c-voice-builder/README.md) · [한국어 안내](v4c-voice-builder/README.ko.md)
 
-Fit a shared TTL using one authorized WAV and exact Korean transcript, then refine the prosody with three teacher seeds and bounded TTL updates. Seven unit tests and one real-model CPU V4-C update passed; full training and listening quality have not been revalidated. No audio or learned styles are included.
+Fit a shared TTL using one authorized WAV and exact Korean transcript, then refine the prosody with three teacher seeds and bounded TTL updates. Seven unit tests and separate real-model CPU V3 (pretrained WavLM-Large and speaker verification) and V4-C updates passed; full training and listening quality have not been revalidated. No audio or learned styles are included.
 
 ## V14 Axis Toolkit
 
