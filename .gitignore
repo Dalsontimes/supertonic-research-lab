@@ -52,3 +52,10 @@
 !st100-ko/holdout.tsv
 !st100-ko/README.md
 !st100-ko/README.ko.md
+!v71-training/
+!v71-training/train.py
+!v71-training/test_train.py
+!v71-training/requirements.txt
+!v71-training/README.md
+!v71-training/README.ko.md
+!v71-training/THIRD_PARTY_NOTICES.md
