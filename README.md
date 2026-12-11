@@ -63,6 +63,12 @@ The historical V71 text set retains 80 recovery/development prompts and 20 held-
 
 Reimplements historical shared-TTL optimization with frozen ST3 and WavLM, pooled layer-4 statistics and multi-resolution spectral loss. Uses the ST100 72 fitting / 8 development / 20 final evaluation split. Supports checkpointing, resume and JSON export. Seven unit tests and a real-model spectral-only TTL update passed on M2 CPU; full pretrained WavLM-Large training is not yet revalidated. No model or voice assets are included.
 
+## V4-C Voice Builder
+
+[**One-reference V3 + V4-C research tool**](v4c-voice-builder/README.md) · [한국어 안내](v4c-voice-builder/README.ko.md)
+
+Fit a shared TTL using one authorized WAV and exact Korean transcript, then refine the prosody with three teacher seeds and bounded TTL updates. Seven unit tests and one real-model CPU V4-C update passed; full training and listening quality have not been revalidated. No audio or learned styles are included.
+
 ## V14 Axis Toolkit
 
 [**Try the standalone V14 toolkit**](v14-axis-toolkit/README.md) · [한국어 사용법](v14-axis-toolkit/README.ko.md)
