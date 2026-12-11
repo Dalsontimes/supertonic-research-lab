@@ -48,6 +48,14 @@
 | V71 — 음색 품질 평가 | [읽기](docs/v71.ko.md) | [Read](docs/v71.en.md) |
 | V14 — 음성 특성 조절축 | [읽기](docs/v14.ko.md) | [Read](docs/v14.en.md) |
 | V4-C — 음색과 운율 | [읽기](docs/v4c.ko.md) | [Read](docs/v4c.en.md) |
+## ST100-KO 한국어 연구 문구
+
+[**한국어 문구 100개 및 사용법**](st100-ko/README.ko.md) · [English guide](st100-ko/README.md)
+
+V71 연구에서 사용한 원문 100개를 학습용 80개와 문장 검증용 20개로 나누어 공개합니다. 음성 및 화자별 자료는 포함하지 않습니다.
+
+[학습용 80문구](st100-ko/train.tsv) · [검증용 20문구](st100-ko/holdout.tsv)
+
 ## V14 음성 조절축 도구
 
 [**V14 독립 도구 사용법**](v14-axis-toolkit/README.ko.md) · [English guide](v14-axis-toolkit/README.md)
