@@ -16,3 +16,6 @@ No external code, data or models are bundled. External research is not claimed a
 
 ## Corrections
 Factual and attribution errors can be corrected. Uncertain findings are distinguished from established facts. Excluding voice assets does not guarantee that every copyright or other rights issue has been resolved.
+
+## ST100 research-prompt exception
+As authorized on 2026-12-11, the [ST100-KO](../st100-ko/README.md) release contains only the 100 generic research prompts. Game dialogue, speaker-specific assets, recordings, generated audio, embeddings and collection metadata remain excluded. No separate reuse license is granted.
