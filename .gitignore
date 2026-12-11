@@ -59,3 +59,11 @@
 !v71-training/README.md
 !v71-training/README.ko.md
 !v71-training/THIRD_PARTY_NOTICES.md
+!v4c-voice-builder/
+!v4c-voice-builder/builder.py
+!v4c-voice-builder/prosody.py
+!v4c-voice-builder/test_builder.py
+!v4c-voice-builder/requirements.txt
+!v4c-voice-builder/THIRD_PARTY_NOTICES.md
+!v4c-voice-builder/README.md
+!v4c-voice-builder/README.ko.md
