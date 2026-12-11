@@ -12,7 +12,7 @@ Research involving real voices requires appropriate consent and data permissions
 - [supertonic.embed](https://github.com/kdrkdrkdr/supertonic.embed): external implementation referenced for context on local modifications.
 - [supertonic-pytorch](https://github.com/chantysothy/supertonic-pytorch): reference to an external PyTorch implementation.
 
-No external code, data or models are bundled. External research is not claimed as our own. No additional reuse license for original documentation is granted until the owner selects one.
+No third-party voice data or model weights are bundled. The V71 converter adaptation and V4-C prosody utilities include attributed MIT-derived portions; see [V71 notices](../v71-training/THIRD_PARTY_NOTICES.md) and [V4-C notices](../v4c-voice-builder/THIRD_PARTY_NOTICES.md). External research is not claimed as our own. No additional reuse license for original documentation is granted until the owner selects one.
 
 ## Corrections
 Factual and attribution errors can be corrected. Uncertain findings are distinguished from established facts. Excluding voice assets does not guarantee that every copyright or other rights issue has been resolved.
