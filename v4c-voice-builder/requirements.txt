@@ -1,0 +1,3 @@
+# Match PyTorch, torchvision and torchaudio builds for your platform.
+-r ../v71-training/requirements.txt
+torchaudio
