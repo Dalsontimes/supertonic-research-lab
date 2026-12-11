@@ -4,6 +4,29 @@ Independent research on local text-to-speech, speech representation and reproduc
 
 This is an independent documentation-first research archive, not an official Supertone project. Research began in August 2026 on Apple Silicon. We share technical knowledge, including unsuccessful experiments, without distributing recordings, speaker profiles, voice embeddings, trained weights, or third-party source code.
 
+## Key discoveries and conclusions
+
+![Research overview: six findings, three conclusions, TTL structure and conceptual latent-space diagrams](docs/figures/research-overview.en.svg)
+
+### Six findings
+
+| Evidence | Finding | Scope |
+|---|---|---|
+| V132 | TTL is a 50 × 256 acoustic Value bank associated with fixed Key slots. | Graph analysis; individual slot meanings remain unresolved. |
+| V72 | Distinct initialization paths can improve voice similarity without converging to the same TTL coordinates. | Multiple functional solutions are plausible, not mathematically proven. |
+| V135 | Some off-span directions are much more sensitive to voice changes than random perturbations. | Historical local experiments; not a universal axis. |
+| V136 / PCA | Small residual components can influence voice characteristics. | Oracle and listening observations; deployment remains unresolved. |
+| V14 | Tested register and speaker directions produced audible changes. | Historical listening evidence; independence and transfer are unproven. |
+| V113–133 | Speaker-recognition features do not automatically map to synthesis coordinates. | Restricted-data generalization gates failed. |
+
+### Three conclusions
+
+1. Evaluate functional voice quality and identity rather than treating exact recovery of an undisclosed TTL as the sole objective.
+2. Prioritize latent-space interpretation and sensitivity over repeating preset interpolation or clone optimization.
+3. Investigate local acoustic coordinate systems first; test shared axes using independent anchors, texts and seeds.
+
+These findings summarize historical experiments, not six new experiments. The diagrams are conceptual; the local-coordinate interpretation is a research hypothesis. No general one-WAV encoder or universal acoustic axes have been demonstrated. [Detailed research atlas](docs/research-atlas.en.md) · [New ST02 benchmark](docs/st02.en.md).
+
 ## Research archive update — 2026-12-11
 
 [Complete research atlas (English)](docs/research-atlas.en.md) · [한국어 연구 총람](docs/research-atlas.ko.md)
