@@ -15,3 +15,6 @@ Compare a candidate and baseline with matched text and synthesis settings; recor
 
 ## Limitations and release scope
 V4-C is based on limited internal cases and does not establish independent unseen-speaker validation or universal superiority. No settings for reproducing a particular voice, reference material, actual style values, weights, speaker-specific assessments or audio are distributed. This release includes research design and lessons only; the experiments were not rerun.
+
+## Standalone implementation
+[V4-C Voice Builder](../v4c-voice-builder/README.md) implements the one-reference V3 and teacher-prosody V4-C objectives. See its guide for tested scope, differences from the historical Studio and usage conditions.
