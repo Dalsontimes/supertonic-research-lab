@@ -8,6 +8,10 @@ Independent research on voice embeddings, timbre and prosody. Started in August 
 
 This repository provides research tools, Korean text prompts, and experimental findings. You supply your own authorized recordings or style JSON files and obtain the models separately. No ready-made custom voices, learned axes, audio or model weights are included.
 
+## Latest research — ST154 (2026-12-15)
+
+[Native PyTorch restoration of V71](docs/st154.en.md) · [한국어](docs/st154.ko.md). A local 2,000-update run retained the shared-TTL objective with a native PyTorch/MPS synthesis path and official ONNX listening. The lowest mean loss on two development prompts was 0.111864 at step 1400 (84.22% below initialization). Research report, not a standalone trainer release; held-out/multi-speaker evaluation and strict gradient equivalence remain unverified.
+
 ## Choose your tool
 
 | What do you want to do? | What you need | Tool |
