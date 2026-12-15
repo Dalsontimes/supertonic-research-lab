@@ -15,7 +15,7 @@ A command-line port of the shared-TTL training path used in ST152–154. Lab tra
 
 ## Required external native implementation
 
-The model reconstruction is from [yentur/supertonic-v3-pytorch](https://github.com/yentur/supertonic-v3-pytorch), based on [chantysothy/supertonic-pytorch](https://github.com/chantysothy/supertonic-pytorch). Obtain the compatible implementation and five converted safetensors files lawfully. The upstream README identifies the converted weights as private. This release does **not** include an independently verified official-ONNX-to-native weight converter. It is not a turnkey trainer for users who have only the public ONNX assets. The existing [V71 public ONNX conversion trainer](../v71-training/README.md) remains an alternative, not the same native backend. Third-party model source is referenced rather than redistributed.
+The native architecture is from [yentur/supertonic-v3-pytorch](https://github.com/yentur/supertonic-v3-pytorch), based on [chantysothy/supertonic-pytorch](https://github.com/chantysothy/supertonic-pytorch). **ST156 converts the verified official ONNX revision into all five compatible safetensors files.** No third-party converted-weight download is required. [Converter guide](onnx-converter/README.md).
 
 Expected native directory:
 
@@ -50,6 +50,24 @@ python -m unittest -v test_core
 ```
 
 Versions match the existing M2 environment (Python 3.11.7), not a clean-install certification. Wheel availability varies by platform.
+
+## Build native weights from official ONNX
+
+Run from the ST154 training directory, with fresh output paths and your actual official ONNX directory. The upstream commit is pinned to the verified architecture.
+
+ ```sh
+git clone https://github.com/yentur/supertonic-v3-pytorch.git native-upstream
+git -C native-upstream checkout --detach 477d01b27cebfda933a97e61a39be365349aab24
+mkdir native-root
+cp native-upstream/supertonic_v3.py native-upstream/models_base.py native-root/
+cp -R native-upstream/assets native-root/
+python -m pip install -r onnx-converter/requirements.txt
+python onnx-converter/convert_onnx.py convert \
+  --mapping onnx-converter/mapping.json \
+  --onnx /path/to/supertonic-3/onnx --out native-root/WEIGHTS
+```
+
+The converter rejects unverified ONNX revisions by SHA256. A real MPS preflight passed with this unmodified upstream architecture and locally converted weights. Set NATIVE below to your newly created native-root.
 
 ## Prepare and preflight
 
