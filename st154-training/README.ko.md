@@ -17,7 +17,7 @@ ST152–154에서 실제 사용한 공유 TTL 최적화 경로를 이식한 공�
 
 ## 중요한 외부 의존성
 
-네이티브 모델 구현은 [yentur/supertonic-v3-pytorch](https://github.com/yentur/supertonic-v3-pytorch)의 v3 재구성 및 [chantysothy/supertonic-pytorch](https://github.com/chantysothy/supertonic-pytorch)에 기반합니다. 별도로 적법하게 확보한 해당 소스와 **호환되는 PyTorch 가중치**가 필요합니다. 상위 저장소 README에 기재된 변환 가중치는 비공개 접근 제한이 있습니다. 공개 공식 ONNX 파일을 이 가중치로 변환하는 독립 실행형 변환기는 현재 제공하지 않습니다. 따라서 공개 ONNX만 가진 환경에서 ST154 네이티브 학습을 바로 실행할 수 있다고 보장하지 않습니다. 공개 ONNX 기반으로 시작하려면 기존 V71 학습기를 이용할 수 있으며, 그 경로는 ST154와 동일한 엔진이 아닙니다.
+네이티브 구조는 [yentur/supertonic-v3-pytorch](https://github.com/yentur/supertonic-v3-pytorch)와 [chantysothy/supertonic-pytorch](https://github.com/chantysothy/supertonic-pytorch)에 기반합니다. **ST156 자체 변환기**로 공식 ONNX에서 호환 가중치 5개를 직접 생성할 수 있습니다. 외부 변환 가중치 다운로드는 필요하지 않습니다. [변환기 설명서](onnx-converter/README.ko.md).
 
 별도 native-root 디렉터리 구조:
 
@@ -52,6 +52,24 @@ python -m unittest -v test_core
 ```
 
 버전은 기존 M2 환경에서 확인된 값입니다. 플랫폼별 휠 또는 버전 접근성은 다를 수 있고 새 환경 설치는 검증하지 않았습니다. Python 3.11.7 환경에서 시험했습니다.
+
+## 공식 ONNX에서 가중치 만들기
+
+다음은 ST154 학습 폴더에서 실행합니다. 모든 출력 경로는 새 경로이며 ONNX 경로는 실제 경로로 바꾸세요. 검증한 외부 커밋을 사용합니다.
+
+ ```sh
+git clone https://github.com/yentur/supertonic-v3-pytorch.git native-upstream
+git -C native-upstream checkout --detach 477d01b27cebfda933a97e61a39be365349aab24
+mkdir native-root
+cp native-upstream/supertonic_v3.py native-upstream/models_base.py native-root/
+cp -R native-upstream/assets native-root/
+python -m pip install -r onnx-converter/requirements.txt
+python onnx-converter/convert_onnx.py convert \
+  --mapping onnx-converter/mapping.json \
+  --onnx /path/to/supertonic-3/onnx --out native-root/WEIGHTS
+```
+
+공식 ONNX 판본의 SHA256을 검사합니다. 불일치 시 변환이 중단됩니다. 이 구조와 변환 가중치로 실제 MPS 역전파까지 통과했습니다. 아래 NATIVE 경로는 생성한 native-root로 지정합니다.
 
 권리를 확보한 단일 화자의 ST100 문장과 정확히 대응하는 모노 44.1 kHz WAV 100개(T001.wav–T100.wav)를 준비합니다. 아래 경로는 각자 실제 경로로 바꿉니다. 자료 목록에는 로컬 경로와 해시가 있으므로 공개하지 마세요.
 
