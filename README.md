@@ -10,7 +10,7 @@ This repository provides research tools, Korean text prompts, and experimental f
 
 ## Latest research — ST154 (2026-12-15)
 
-**[ST154 training source and setup](st154-training/README.md)** · Real M2/MPS preflight and six unit tests passed; compatible native weights required separately.
+**[ST154 training source and setup](st154-training/README.md)** · Real M2/MPS preflight and six unit tests passed; [ST156 ONNX weight converter](st154-training/onnx-converter/README.md) reconstructs compatible weights directly from the verified official ONNX.
 
 [Native PyTorch restoration of V71](docs/st154.en.md) · [한국어](docs/st154.ko.md). A local 2,000-update run retained the shared-TTL objective with a native PyTorch/MPS synthesis path and official ONNX listening. The lowest mean loss on two development prompts was 0.111864 at step 1400 (84.22% below initialization). Research report, not a standalone trainer release; held-out/multi-speaker evaluation and strict gradient equivalence remain unverified.
 
