@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.wav
+*.pt
+*.safetensors
+*.onnx
+manifest*.json
+runs/
+WEIGHTS/
+.venv/
