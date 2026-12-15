@@ -10,7 +10,7 @@
 
 ## 최신 연구 — ST154 (2026-12-15)
 
-**[ST154 학습 소스 및 설치 설명서](st154-training/README.ko.md)** · M2/MPS 실모델 사전 시험 통과, 단위 시험 6개. 호환 네이티브 가중치 별도 확보 필요.
+**[ST154 학습 소스 및 설치 설명서](st154-training/README.ko.md)** · M2/MPS 실모델 사전 시험 통과, 단위 시험 6개. [ST156 ONNX 가중치 변환기](st154-training/onnx-converter/README.ko.md) 공개 — 공식 ONNX에서 가중치 직접 생성.
 
 [V71 네이티브 PyTorch 복원 연구](docs/st154.ko.md) · [English](docs/st154.en.md). 공유 TTL 목적함수를 유지한 네이티브 PyTorch/MPS 경로에서 2,000회 로컬 업데이트와 공식 ONNX 청취 시험을 완료했습니다. 두 개발 문장의 평균 최저 손실은 1400스텝 0.111864(초기 대비 84.22% 감소)입니다. The training source is also published separately; 미사용 자료·다화자 평가와 엄격한 기울기 동등성은 검증되지 않았습니다.
 
